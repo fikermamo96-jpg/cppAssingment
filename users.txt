@@ -1,0 +1,6 @@
+admin,admin123,0,1,
+firdos,1234,2,2,
+seada2,1234,1,1,C:\Users\HELLO\Desktop\cppAssingment\logo.bmp
+muaz,1234,2,1,C:\Users\HELLO\Desktop\cppAssingment\logo.bmp
+firdi,1234,1,1,C:\Users\HELLO\Desktop\cppAssingment\logo.bmp
+hosana,1234,2,1,C:\Users\HELLO\Desktop\cppAssingment\logo.bmp
